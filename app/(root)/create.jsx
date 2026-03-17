@@ -21,7 +21,7 @@ const CATEGORIES = [
   { id: "transportation", name: "Transportation", icon: "car" },
   { id: "entertainment", name: "Entertainment", icon: "film" },
   { id: "bills", name: "Bills", icon: "receipt" },
-  { id: "house", name: "House Bills", icon: "house" },
+  { id: "house", name: "House Bills", icon: "home" },
   { id: "income", name: "Income", icon: "cash" },
   { id: "other", name: "Other", icon: "ellipsis-horizontal" },
 ];
